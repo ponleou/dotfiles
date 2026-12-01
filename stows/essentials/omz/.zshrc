@@ -133,6 +133,7 @@ alias gc="git commit -m"
 alias gcf="git commit --fixup"
 alias gr="git rebase"
 alias gra="git rebase -i --autosquash"
+alias grs="git reset"
 alias gb="git branch"
 alias gco="git checkout"
 alias gcb="git checkout -b"
@@ -144,8 +145,8 @@ alias ob="sudo systemctl start pon-onbattery"
 
 alias tiel="~/.local/bin/llama-cpp/llama-cpp_tiel.sh"
 alias mellum="~/.local/bin/llama-cpp/llama-cpp_mellum.sh"
-alias lfm="~/.local/bin/llama-cpp/llama-cpp_lfm.sh"
 alias ornith="~/.local/bin/llama-cpp/llama-cpp_ornith.sh"
+alias spark="~/.local/bin/llama-cpp/llama-cpp_spark.sh"
 alias kllama="~/.local/bin/llama-cpp/kill_llama-cpp.sh"
 
 source ~/.zsh/theme-zsh-syntax-highlighting.zsh 
