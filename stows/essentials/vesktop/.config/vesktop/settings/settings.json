@@ -31,7 +31,7 @@
             "enabled": false
         },
         "MessageEventsAPI": {
-            "enabled": false
+            "enabled": true
         },
         "MessagePopoverAPI": {
             "enabled": false
@@ -588,6 +588,30 @@
         },
         "BetterYouTubeEmbeds": {
             "enabled": true
+        },
+        "AddAttachments": {
+            "enabled": false
+        },
+        "BetterSearch": {
+            "enabled": false
+        },
+        "DirectFileDownload": {
+            "enabled": false
+        },
+        "EditUsers": {
+            "enabled": false
+        },
+        "GifProviderSwitcher": {
+            "enabled": false
+        },
+        "JumpToTop": {
+            "enabled": false
+        },
+        "MutedServersActivityBadge": {
+            "enabled": false
+        },
+        "NoMiddleClickPaste": {
+            "enabled": false
         }
     },
     "notifications": {
@@ -600,7 +624,7 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1795789418040
+        "settingsSyncVersion": 1796112295765
     },
     "uiElements": {
         "chatBarButtons": {},
