@@ -142,11 +142,11 @@ get_latest_pr_index() {
   local from=$1
   local to=$2
 
-  local index=$(tea pr ls --fields index,head,base --state open -o json | jq -r '.[] | select(.head=="'"$from"'" and .base=="'"$to"'") | .index' | sort -n | tail -1)
+  local index=$(gt pr list --json number,head,base --state open | jq -r '.[] | select(.head=="'"$from"'" and .base=="'"$to"'") | .number' | sort -n | tail -1)
 
   if [[ -z "$index" ]]; then
-    tea pr create --head "$from" --base "$to" --title "v$(cat $SCRIPT_DIR/../.version)" --labels "runner-bot"
-    index=$(tea pr ls --fields index,head,base --state open -o json | jq -r '.[] | select(.head=="'"$from"'" and .base=="'"$to"'") | .index' | sort -n | tail -1)
+    gt pr create --head "$from" --base "$to" --title "v$(cat $SCRIPT_DIR/../.version)" -l runner-bot
+    index=$(gt pr list --json number,head,base --state open | jq -r '.[] | select(.head=="'"$from"'" and .base=="'"$to"'") | .number' | sort -n | tail -1)
     if [[ -z "$index" ]]; then
       exit 1
     fi
@@ -161,7 +161,7 @@ post_report() {
   cd $SCRIPT_DIR
   pr_index=$(get_latest_pr_index $MERGE_BRANCH "main")
 
-  local comment_feedback=$(tea comment $pr_index "$(cat $FILE)")
+  local comment_feedback=$(gt pr comment $pr_index --body "$(cat $FILE)")
 
   comment_feedback=$(echo "$comment_feedback" | sed 's/^[[:space:]]*//;s/[[:space:]]*$//') # trim whitespace
   # if more than 5 lines, show the first 2 lines and last 2 line
