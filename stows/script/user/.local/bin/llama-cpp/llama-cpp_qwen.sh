@@ -7,6 +7,6 @@ pid_file="$LLAMA_CACHE/pid"
 
 [[ -s "$pid_file" ]] && exit 1
 
-nohup llama-server --device Vulkan1 -hf peculiar-ragdoll/Sharp-Spark-X2.6-4B-GGUF:Q6_K_XL -ngl all -c 128000 -ctk f16 -ctv q8_0 -np 1 --temp 1.0 --top-p 0.95 --top-k -1 --min_p 0.0 --presence_penalty 0.0 --repeat_penalty 1.0  --no-mmproj --jinja --port 9931 > >(awk '{ print strftime("[%Y-%m-%d %H:%M:%S]"), $0; fflush() }' >> "$log_file") 2>&1 &
+nohup rustingstrata serve --model /opt/llama.cpp/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf --gpu --backend hip --ctx 131072 --vram-margin 192 --prefill-cpu --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0 --presence-penalty 0.0 --repeat-penalty 1.0 --force-sampling --threads 8 --k q8 --v q4 --addr 127.0.0.1:9931 --alias qwen4-35b > >(awk '{ print strftime("[%Y-%m-%d %H:%M:%S]"), $0; fflush() }' >> "$log_file") 2>&1 &
 
 echo $! > "$pid_file"
