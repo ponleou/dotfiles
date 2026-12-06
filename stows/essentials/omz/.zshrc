@@ -143,11 +143,9 @@ alias gl="git log"
 alias op="sudo systemctl start pon-onpower"
 alias ob="sudo systemctl start pon-onbattery"
 
-alias tiel="~/.local/bin/llama-cpp/llama-cpp_tiel.sh"
-alias mellum="~/.local/bin/llama-cpp/llama-cpp_mellum.sh"
-alias ornith="~/.local/bin/llama-cpp/llama-cpp_ornith.sh"
 alias spark="~/.local/bin/llama-cpp/llama-cpp_spark.sh"
-alias kllama="~/.local/bin/llama-cpp/kill_llama-cpp.sh"
+alias qwen="~/.local/bin/llm/rustingstrata_qwen.sh"
+alias kllm="~/.local/bin/llm/kill_llm.sh"
 
 source ~/.zsh/theme-zsh-syntax-highlighting.zsh 
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
