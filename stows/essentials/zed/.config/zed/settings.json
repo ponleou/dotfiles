@@ -1,4 +1,7 @@
 {
+  "collaboration_panel": {
+    "button": false
+  },
   "cli_default_open_behavior": "new_window",
   "accessible_mode": true,
   "close_panel_on_toggle": false,
