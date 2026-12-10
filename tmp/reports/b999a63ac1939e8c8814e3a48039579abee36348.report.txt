@@ -1,0 +1,86 @@
+
+Squashed commits from autocommit/[b4218c8cd8bc58a5f36c583f701fe9f256efc1ac](https://codeberg.org/ponleou/dotfiles/commit/b4218c8cd8bc58a5f36c583f701fe9f256efc1ac)
+Last no-diff commit found from autocommit: [4f64cde618e8e909155a2ed955e383fb8d7c1f81](https://codeberg.org/ponleou/dotfiles/commit/4f64cde618e8e909155a2ed955e383fb8d7c1f81)
+
+commit count: 20
+diff:
+```
+
+A	service-scripts/hooks/zed_build_essentials.sh
+A	stows/essentials/build/zed/build.sh
+A	stows/essentials/build/zed/settings_build_hook.sh
+A	stows/essentials/build/zed/settings.json
+A	stows/essentials/build/zed/settings.json.build
+A	stows/essentials/zed/.config/zed/base
+A	stows/essentials/zed/,config/zed/.gitignore
+A	stows/essentials/zed/,config/zed/.prettierrc
+A	stows/essentials/zed/,config/zed/settings.json
+A	stows/essentials/zed/.config/zed/settings.json.build
+A	stows/essentials/zed/.config/zed/theme
+A	stows/essentials/zed/.config/zed/themes
+A	stows/essentials/zed/,config/zed/themes/catppuccin-green.json
+A	stows/essentials/zed/,config/zed/themes/catppuccin-mauve.json
+A	stows/essentials/zed/,config/zed/themes/catppuccin-peach.json
+A	stows/essentials/zed/,config/zed/themes/catppuccin-rosewater.json
+A	stows/essentials/zed/,config/zed/themes/catppuccin-sapphire.json
+A	stows/essentials/zed/,config/zed/themes/catppuccin-yellow.json
+A	stows/mocha/accents/green/nwg-look/.config/assets
+A	stows/mocha/base/zed-base/zed/mocha-option
+A	stows/mocha/build/zed/build.sh
+A	stows/mocha/build/zed/settings.json
+A	stows/mocha/build/zed/settings.json.build
+D	service-scripts/hooks/Code_build_essentials.sh
+D	stows/essentials/build/Code/build.sh
+D	stows/essentials/build/Code/settings_build_hook.sh
+D	stows/essentials/build/Code/settings.json
+D	stows/essentials/build/Code/settings.json.build
+D	stows/essentials/Code/.config/Code/User/.gitignore
+D	stows/essentials/Code/.config/Code/User/settings.json.build
+D	stows/essentials/Code/.stow-local-ignore
+D	stows/essentials/zed/.config/zed/theme
+D	stows/mocha/accents/green/nwg-look/.config/assets
+D	stows/mocha/build/Code/build.sh
+D	stows/mocha/build/Code/settings.json
+D	stows/mocha/build/Code/settings.json.build
+M	stow-essentials.sh
+M	stow-mocha.sh
+M	stows/essentials/build/zed/settings_build_hook.sh
+M	stows/essentials/omz/.zshrc
+M	stows/essentials/zed/.config/zed/settings.json
+M	stows/essentials/zed/.config/zed/settings.json.build
+M	stows/essentials/zed/.config/zed/theme
+M	stows/mocha/build/zed/build.sh
+R100	stows/essentials/zed/,config/zed/.gitignore	stows/essentials/zed/.config/zed/.gitignore
+R100	stows/essentials/zed/,config/zed/.prettierrc	stows/essentials/zed/.config/zed/.prettierrc
+R100	stows/essentials/zed/,config/zed/settings.json	stows/essentials/zed/.config/zed/settings.json
+R100	stows/essentials/zed/,config/zed/themes/catppuccin-green.json	stows/mocha/accents/green/zed/.config/zed/theme/catppuccin-green.json
+R100	stows/essentials/zed/,config/zed/themes/catppuccin-mauve.json	stows/mocha/accents/mauve/zed/.config/zed/theme/catppuccin-mauve.json
+R100	stows/essentials/zed/,config/zed/themes/catppuccin-peach.json	stows/mocha/accents/peach/zed/.config/zed/theme/catppuccin-peach.json
+R100	stows/essentials/zed/,config/zed/themes/catppuccin-rosewater.json	stows/mocha/accents/rosewater/zed/.config/zed/theme/catppuccin-rosewater.json
+R100	stows/essentials/zed/,config/zed/themes/catppuccin-sapphire.json	stows/mocha/accents/sapphire/zed/.config/zed/theme/catppuccin-sapphire.json
+R100	stows/essentials/zed/,config/zed/themes/catppuccin-yellow.json	stows/mocha/accents/yellow/zed/.config/zed/theme/catppuccin-yellow.json
+R100	stows/mocha/accents/green/zed/.config/zed/theme/catppuccin-green.json	stows/mocha/accents/green/zed-option/theme/catppuccin-green.json
+R100	stows/mocha/accents/green/zed-option/theme/catppuccin-green.json	stows/mocha/accents/green/zed-option/zed/catppuccin-green.json
+R100	stows/mocha/accents/green/zed-option/zed/catppuccin-green.json	stows/mocha/accents/green/zed-option/zed/theme/catppuccin-green.json
+R100	stows/mocha/accents/green/zed-option/zed/theme/catppuccin-green.json	stows/mocha/accents/green/zed-option/zed/themes/catppuccin-green.json
+R100	stows/mocha/accents/mauve/zed/.config/zed/theme/catppuccin-mauve.json	stows/mocha/accents/mauve/zed-option/theme/catppuccin-mauve.json
+R100	stows/mocha/accents/mauve/zed-option/theme/catppuccin-mauve.json	stows/mocha/accents/mauve/zed-option/zed/catppuccin-mauve.json
+R100	stows/mocha/accents/mauve/zed-option/zed/catppuccin-mauve.json	stows/mocha/accents/mauve/zed-option/zed/theme/catppuccin-mauve.json
+R100	stows/mocha/accents/mauve/zed-option/zed/theme/catppuccin-mauve.json	stows/mocha/accents/mauve/zed-option/zed/themes/catppuccin-mauve.json
+R100	stows/mocha/accents/peach/zed/.config/zed/theme/catppuccin-peach.json	stows/mocha/accents/peach/zed-option/theme/catppuccin-peach.json
+R100	stows/mocha/accents/peach/zed-option/theme/catppuccin-peach.json	stows/mocha/accents/peach/zed-option/zed/catppuccin-peach.json
+R100	stows/mocha/accents/peach/zed-option/zed/catppuccin-peach.json	stows/mocha/accents/peach/zed-option/zed/theme/catppuccin-peach.json
+R100	stows/mocha/accents/peach/zed-option/zed/theme/catppuccin-peach.json	stows/mocha/accents/peach/zed-option/zed/themes/catppuccin-peach.json
+R100	stows/mocha/accents/rosewater/zed/.config/zed/theme/catppuccin-rosewater.json	stows/mocha/accents/rosewater/zed-option/theme/catppuccin-rosewater.json
+R100	stows/mocha/accents/rosewater/zed-option/theme/catppuccin-rosewater.json	stows/mocha/accents/rosewater/zed-option/zed/catppuccin-rosewater.json
+R100	stows/mocha/accents/rosewater/zed-option/zed/catppuccin-rosewater.json	stows/mocha/accents/rosewater/zed-option/zed/theme/catppuccin-rosewater.json
+R100	stows/mocha/accents/rosewater/zed-option/zed/theme/catppuccin-rosewater.json	stows/mocha/accents/rosewater/zed-option/zed/themes/catppuccin-rosewater.json
+R100	stows/mocha/accents/sapphire/zed/.config/zed/theme/catppuccin-sapphire.json	stows/mocha/accents/sapphire/zed-option/theme/catppuccin-sapphire.json
+R100	stows/mocha/accents/sapphire/zed-option/theme/catppuccin-sapphire.json	stows/mocha/accents/sapphire/zed-option/zed/catppuccin-sapphire.json
+R100	stows/mocha/accents/sapphire/zed-option/zed/catppuccin-sapphire.json	stows/mocha/accents/sapphire/zed-option/zed/theme/catppuccin-sapphire.json
+R100	stows/mocha/accents/sapphire/zed-option/zed/theme/catppuccin-sapphire.json	stows/mocha/accents/sapphire/zed-option/zed/themes/catppuccin-sapphire.json
+R100	stows/mocha/accents/yellow/zed/.config/zed/theme/catppuccin-yellow.json	stows/mocha/accents/yellow/zed-option/theme/catppuccin-yellow.json
+R100	stows/mocha/accents/yellow/zed-option/theme/catppuccin-yellow.json	stows/mocha/accents/yellow/zed-option/zed/catppuccin-yellow.json
+R100	stows/mocha/accents/yellow/zed-option/zed/catppuccin-yellow.json	stows/mocha/accents/yellow/zed-option/zed/theme/catppuccin-yellow.json
+R100	stows/mocha/accents/yellow/zed-option/zed/theme/catppuccin-yellow.json	stows/mocha/accents/yellow/zed-option/zed/themes/catppuccin-yellow.json
+```
