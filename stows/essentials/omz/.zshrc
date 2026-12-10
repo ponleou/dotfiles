@@ -144,7 +144,7 @@ alias gl="git log"
 alias op="sudo systemctl start pon-onpower"
 alias ob="sudo systemctl start pon-onbattery"
 
-alias spark="~/.local/bin/llama-cpp/llama-cpp_spark.sh"
+alias inkling="~/PolyStrata/terminal/run-inkling-inkling-2-mini-gsq-rco-iq3_s.sh"
 alias qwen="~/.local/bin/llm/rustingstrata_qwen.sh"
 alias kllm="~/.local/bin/llm/kill_llm.sh"
 
