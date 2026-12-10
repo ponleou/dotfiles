@@ -1,12 +1,12 @@
 #!/bin/bash
 
 mocha_packages="btop nwg-look qt6ct rofi swaylock swaync waybar wlogout zsh"
-mocha_bases="alacritty-base nvim-base sway-base vesktop-base"
+mocha_bases="alacritty-base nvim-base sway-base vesktop-base zed-base"
 
 accent_packages="nwg-look qt6ct zen"
-accent_options="rofi-option sway-option swaync-option vesktop-option waybar-option wlogout-option"
+accent_options="rofi-option sway-option swaync-option vesktop-option waybar-option wlogout-option zed-option"
 
-build_packages="Code VSCodium"
+build_packages="VSCodium zed"
 
 script_dir="$(dirname "$(realpath "$0")")" # directory of where the script is
 

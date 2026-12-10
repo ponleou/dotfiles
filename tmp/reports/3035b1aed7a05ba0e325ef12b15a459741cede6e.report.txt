@@ -1,0 +1,9 @@
+
+Squashed commits from autocommit/[94d34fc8b76bc01d704d2fc9a5bb59dee13d4c5f](https://codeberg.org/ponleou/dotfiles/commit/94d34fc8b76bc01d704d2fc9a5bb59dee13d4c5f)
+Last no-diff commit found from autocommit: [be994eb7424ba7aba7756d09ac3919e8b9fa2226](https://codeberg.org/ponleou/dotfiles/commit/be994eb7424ba7aba7756d09ac3919e8b9fa2226)
+
+commit count: 1
+diff:
+```
+M	stows/essentials/omz/.zshrc
+```

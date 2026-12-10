@@ -73,7 +73,7 @@ trigger_hook() {
 
 check_connection() {
   ssh -T git@codeberg.org
-  tea whoami
+  gt api user --jq .login
 }
 
 export SCRIPT_DIR
