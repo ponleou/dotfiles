@@ -118,7 +118,7 @@ export GPG_TTY=$(tty)
 # llama.cpp models location
 export LLAMA_CACHE="/opt/llama.cpp"
 
-alias code='codium' 
+alias code='zeditor' 
 
 dotfiles_path="~/.dotfiles"
 alias sm="$dotfiles_path/stow-mocha.sh"
