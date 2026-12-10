@@ -162,7 +162,7 @@
       "language_servers": [
         "nil",
         "!nixd",
-        "discord-presence"
+        "discord_presence"
       ],
       "formatter": {
         "external": {

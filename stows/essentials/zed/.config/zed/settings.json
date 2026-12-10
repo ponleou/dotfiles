@@ -153,7 +153,7 @@
   },
   "languages": {
     "Nix": {
-      "language_servers": ["nil", "!nixd", "discord-presence"],
+      "language_servers": ["nil", "!nixd", "discord_presence"],
       "formatter": {
         "external": {
           "command": "nixfmt",
