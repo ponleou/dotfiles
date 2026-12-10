@@ -1,1 +1,157 @@
-
+{
+  "cli_default_open_behavior": "new_window",
+  "accessible_mode": true,
+  "close_panel_on_toggle": false,
+  "zoomed_padding": true,
+  "focus_follows_mouse": {
+    "enabled": true
+  },
+  "bottom_dock_layout": "full",
+  "search": {
+    "button": true
+  },
+  "edit_predictions": {
+    "button": true
+  },
+  "diagnostics": {
+    "button": true
+  },
+  "text_rendering_mode": "platform_default",
+  "buffer_line_height": "comfortable",
+  "use_display_p3": false,
+  "agent_buffer_font_size": 11.0,
+  "icon_theme": {
+    "mode": "light",
+    "light": "Catppuccin Mocha",
+    "dark": "Catppuccin Mocha"
+  },
+  "proxy": "",
+  "git": {
+    "date_format": "locale"
+  },
+  "agent": {
+    "button": true,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "outline_panel": {
+    "default_width": 240.0,
+    "button": true
+  },
+  "tab_bar": {
+    "show": true
+  },
+  "tabs": {
+    "close_position": "left",
+    "git_status": true
+  },
+  "pane_split_direction_horizontal": "down",
+  "active_pane_modifiers": {
+    "border_size": 0.0,
+    "inactive_opacity": 1.0
+  },
+  "window_decorations": "server",
+  "window_title_format": "${projectName}${separator}${fileName}",
+  "git_panel": {
+    "status_style": "icon",
+    "default_width": 240.0,
+    "dock": "left"
+  },
+  "debugger": {
+    "button": true,
+    "default_width": 240.0,
+    "dock": "left"
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "line_endings_button": true,
+    "cursor_position_button": false,
+    "active_language_button": true
+  },
+  "title_bar": {
+    "open_menus_on_hover": false,
+    "show_worktree_name": false,
+    "show_project_items": false,
+    "show_user_picture": true,
+    "show_branch_name": false,
+    "button_layout": "platform_default",
+    "show_menus": false,
+    "show_user_menu": false,
+    "show_branch_status_icon": false,
+    "show_onboarding_banner": false,
+    "show_sign_in": false,
+    "show": "always"
+  },
+  "project_panel": {
+    "scrollbar": {
+      "show": "auto"
+    },
+    "bold_folder_labels": false,
+    "indent_size": 20.0,
+    "folder_indicator": "icon",
+    "file_icons": true,
+    "entry_spacing": "standard",
+    "dock": "left",
+    "button": true
+  },
+  "markdown_preview": {
+    "font_family": "Work Sans"
+  },
+  "ui_font_family": "Work Sans",
+  "prettier": {
+    "allowed": true
+  },
+  "vim": {
+    "use_system_clipboard": "on_yank"
+  },
+  "disable_ai": true,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "terminal": {
+    "button": true,
+    "toolbar": {
+      "breadcrumbs": false
+    },
+    "default_height": 240.0,
+    "blinking": "terminal_controlled",
+    "font_size": 11.0,
+    "dock": "bottom",
+    "font_family": "FiraCode Nerd Font Mono",
+    "font_fallbacks": [
+      ".ZedMono"
+    ]
+  },
+  "base_keymap": "VSCode",
+  "relative_line_numbers": "enabled",
+  "gutter": {
+    "line_numbers": true
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "buffer_font_fallbacks": [
+    ".ZedMono"
+  ],
+  "buffer_font_family": "FiraCode Nerd Font Mono",
+  "file_types": {
+    "cpp": [
+      "*.hip"
+    ]
+  },
+  "soft_wrap": "editor_width",
+  "tab_size": 2,
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "vim_mode": true,
+  "ui_font_size": 13.0,
+  "buffer_font_size": 11.0,
+  "theme": {
+    "mode": "",
+    "light": "",
+    "dark": ""
+  }
+}
