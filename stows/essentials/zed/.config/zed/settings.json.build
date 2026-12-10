@@ -1,4 +1,7 @@
 {
+  "collaboration_panel": {
+    "button": false
+  },
   "cli_default_open_behavior": "new_window",
   "accessible_mode": true,
   "close_panel_on_toggle": false,
@@ -153,5 +156,23 @@
     "mode": "",
     "light": "",
     "dark": ""
+  },
+  "languages": {
+    "Nix": {
+      "language_servers": [
+        "nil",
+        "!nixd",
+        "discord_presence"
+      ],
+      "formatter": {
+        "external": {
+          "command": "nixfmt",
+          "arguments": [
+            "--quiet",
+            "--"
+          ]
+        }
+      }
+    }
   }
 }

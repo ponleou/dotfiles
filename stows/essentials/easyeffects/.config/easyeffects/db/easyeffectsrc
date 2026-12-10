@@ -1,2 +1,6 @@
 [StreamOutputs]
-usedPresets=G14 Speaker:97,none:84,Bose QC Ultra Earbuds:24
+usedPresets=G14 Speaker:114,none:109,Bose QC Ultra Earbuds:31,Soundcore Space One:11
+
+[Window]
+height=769
+width=848
