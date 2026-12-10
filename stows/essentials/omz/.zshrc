@@ -118,9 +118,10 @@ export GPG_TTY=$(tty)
 # llama.cpp models location
 export LLAMA_CACHE="/opt/llama.cpp"
 
-alias code='codium' 
+alias code='zeditor' 
 
 dotfiles_path="~/.dotfiles"
+alias se="$dotfiles_path/stow-essentials.sh"
 alias sm="$dotfiles_path/stow-mocha.sh"
 
 alias gm="cat ~/.git_messages.doc"
@@ -133,6 +134,7 @@ alias gc="git commit -m"
 alias gcf="git commit --fixup"
 alias gr="git rebase"
 alias gra="git rebase -i --autosquash"
+alias grs="git reset"
 alias gb="git branch"
 alias gco="git checkout"
 alias gcb="git checkout -b"
@@ -142,10 +144,9 @@ alias gl="git log"
 alias op="sudo systemctl start pon-onpower"
 alias ob="sudo systemctl start pon-onbattery"
 
-alias tielq="~/.local/bin/llama-cpp/llama-cpp_tiel-quality.sh"
-# alias tiel="~/.local/bin/llama-cpp/llama-cpp_tiel.sh"
-alias tielf="~/.local/bin/llama-cpp/llama-cpp_tiel-fast.sh"
-alias kllama="~/.local/bin/llama-cpp/kill_llama-cpp.sh"
+alias inkling="~/PolyStrata/terminal/run-inkling-inkling-2-mini-gsq-rco-iq3_s.sh"
+alias qwen="~/.local/bin/llm/rustingstrata_qwen.sh"
+alias kllm="~/.local/bin/llm/kill_llm.sh"
 
 source ~/.zsh/theme-zsh-syntax-highlighting.zsh 
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

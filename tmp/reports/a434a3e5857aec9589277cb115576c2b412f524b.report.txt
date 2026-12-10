@@ -1,0 +1,21 @@
+
+Squashed commits from autocommit/[a5430e2af5f2c67535c618c5cad8b36d6ebeeaba](https://codeberg.org/ponleou/dotfiles/commit/a5430e2af5f2c67535c618c5cad8b36d6ebeeaba)
+Last no-diff commit found from autocommit: [c002bbdcb7e30857860710c1fa995d8a666f7b07](https://codeberg.org/ponleou/dotfiles/commit/c002bbdcb7e30857860710c1fa995d8a666f7b07)
+
+commit count: 6
+diff:
+```
+
+A	stows/script/user/.local/bin/llama-cpp/llama-cpp_qwen.sh
+D	"stows/script/user/.local/bin/llama-cpp/\\"
+D	stows/script/user/.local/bin/llama-cpp/llama-cpp_mellum.sh
+D	stows/script/user/.local/bin/llama-cpp/llama-cpp_ornith.sh
+D	stows/script/user/.local/bin/llama-cpp/llama-cpp_tiel.sh
+M	stows/essentials/omz/.zshrc
+M	stows/script/user/.local/bin/llama-cpp/llama-cpp_qwen.sh
+M	stows/script/user/.local/bin/llama-cpp/llama-cpp_spark.sh
+M	stows/script/user/.local/bin/llm/rustingstrata_qwen.sh
+R100	stows/script/user/.local/bin/llama-cpp/kill_llama-cpp.sh	stows/script/user/.local/bin/llm/kill_llm.sh
+R100	stows/script/user/.local/bin/llama-cpp/llama-cpp_qwen.sh	stows/script/user/.local/bin/llm/rustingstrata_qwen.sh
+R100	stows/script/user/.local/bin/llama-cpp/llama-cpp_spark.sh	stows/script/user/.local/bin/llm/llama-cpp_spark.sh
+```

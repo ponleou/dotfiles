@@ -11,5 +11,6 @@ font-antialiasing=rgba
 font-rgba-order=rgb
 text-scaling-factor=1.0
 color-scheme=prefer-dark
+theme-name=ocean
 event-sounds=true
 input-feedback-sounds=false
