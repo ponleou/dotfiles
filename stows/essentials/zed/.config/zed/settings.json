@@ -120,9 +120,7 @@
     "font_size": 11.0,
     "dock": "bottom",
     "font_family": "FiraCode Nerd Font Mono",
-    "font_fallbacks": [
-      ".ZedMono"
-    ]
+    "font_fallbacks": [".ZedMono"]
   },
   "base_keymap": "VSCode",
   "relative_line_numbers": "enabled",
@@ -132,14 +130,10 @@
   "minimap": {
     "show": "never"
   },
-  "buffer_font_fallbacks": [
-    ".ZedMono"
-  ],
+  "buffer_font_fallbacks": [".ZedMono"],
   "buffer_font_family": "FiraCode Nerd Font Mono",
   "file_types": {
-    "cpp": [
-      "*.hip"
-    ]
+    "cpp": ["*.hip"]
   },
   "soft_wrap": "editor_width",
   "tab_size": 2,
@@ -153,5 +147,16 @@
     "mode": "dark",
     "light": "",
     "dark": "Catppuccin Mocha (rosewater)"
+  },
+  "languages": {
+    "Nix": {
+      "language_servers": ["nil", "!nixd"],
+      "formatter": {
+        "external": {
+          "command": "nixfmt",
+          "arguments": ["--quiet", "--"]
+        }
+      }
+    }
   }
 }
