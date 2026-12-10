@@ -25,7 +25,8 @@ My highly customisable rice for my Arch Linux + SwayFX machine based on Catppucc
 - swaylock
 - SwayNC
 - Vesktop
-- VSCode and VSCodium
+- VSCodium
+- Zed
 - Zen Browser
 - WayBar
 - wlogout
