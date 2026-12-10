@@ -161,7 +161,8 @@
     "Nix": {
       "language_servers": [
         "nil",
-        "!nixd"
+        "!nixd",
+        "discord-presence"
       ],
       "formatter": {
         "external": {
