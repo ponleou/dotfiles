@@ -7,6 +7,6 @@ pid_file="$LLAMA_CACHE/pid"
 
 [[ -s "$pid_file" ]] && exit 1
 
-nohup rustingstrata serve --model /opt/llama.cpp/models--ISTA-DASLab--Qwen4-35B-A3B-GSQ-RCO-GGUF/snapshots/e16ce2d2a5dd6d30fbb0b65b53b98043a484ffce/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf --gpu --backend hip --ctx 131072 --vram-margin 192 --prefill-cpu --pin --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0 --presence-penalty 0.0 --repeat-penalty 1.05 --force-sampling --threads 8 --k q8 --v q4 --addr 127.0.0.1:9931 --alias qwen4-35b > >(awk '{ print strftime("[%Y-%m-%d %H:%M:%S]"), $0; fflush() }' >> "$log_file") 2>&1 &
+nohup rustingstrata serve --model /opt/llama.cpp/models--ukisai--Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF/snapshots/e7d39139c8de44ba535ae9b10c56bfa34870f160/Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf --gpu --backend hip --ctx 131072 --vram-margin 192 --prefill-cpu --pin --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0 --presence-penalty 0.0 --repeat-penalty 1.0 --force-sampling --threads 8 --k q8 --v q4 --addr 127.0.0.1:9931 --alias qwen4-35b > >(awk '{ print strftime("[%Y-%m-%d %H:%M:%S]"), $0; fflush() }' >> "$log_file") 2>&1 &
 
 echo $! > "$pid_file"
