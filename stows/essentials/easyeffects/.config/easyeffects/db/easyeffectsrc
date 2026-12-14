@@ -1,6 +1,18 @@
+[Presets]
+lastLoadedOutputPreset=Bose QC Ultra Earbuds
+
+[StreamInputs]
+inputDevice=bluez_input.BC:87:FA:F4:61:D3
+visiblePage=pluginsPage
+
 [StreamOutputs]
-usedPresets=G14 Speaker:114,none:109,Bose QC Ultra Earbuds:31,Soundcore Space One:11
+mostUsedPresets=G14 Speaker,none,Bose QC Ultra Earbuds,Soundcore Space One
+outputDevice=bluez_output.BC_87_FA_F4_61_D3.1
+plugins=equalizer#0,equalizer#1
+usedPresets=G14 Speaker:115,none:109,Bose QC Ultra Earbuds:32,Soundcore Space One:11
+visiblePage=pluginsPage
+visiblePlugin=equalizer#0
 
 [Window]
-height=769
-width=848
+height=1022
+width=1692
