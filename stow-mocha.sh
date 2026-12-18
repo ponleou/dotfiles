@@ -3,7 +3,7 @@
 mocha_packages="btop nwg-look qt6ct rofi swaylock swaync waybar wlogout zsh"
 mocha_bases="alacritty-base nvim-base sway-base vesktop-base zed-base"
 
-accent_packages="nwg-look qt6ct zen"
+accent_packages="nwg-look qt6ct sysc-greet zen"
 accent_options="rofi-option sway-option swaync-option vesktop-option waybar-option wlogout-option zed-option"
 
 build_packages="VSCodium zed"
