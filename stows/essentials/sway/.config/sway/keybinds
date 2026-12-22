@@ -113,7 +113,7 @@ set $file dolphin
     bindsym $mod+Shift+8 move container to workspace number 8
     bindsym $mod+Shift+9 move container to workspace number 9
     bindsym $mod+Shift+0 move container to workspace number 10
-    bindsym $mod+Shift+s exec bash -c "~/.config/sway/scripts/spread-to-workspaces.sh"
+    bindsym $mod+Shift+s exec bash -c "~/.config/sway/scripts/spread-to-workspaces.sh && ~/.config/sway/scripts/reorder-workspace.sh"
 
     bindsym $mod+Shift+x exec bash -c "swaymsg 'move container to workspace $(~/.config/sway/scripts/next-or-new-workspace.sh), workspace next' && ~/.config/sway/scripts/reorder-workspace.sh"
     bindsym $mod+Shift+z exec bash -c "swaymsg 'move container to workspace $(~/.config/sway/scripts/previous-or-new-workspace.sh), workspace prev' && ~/.config/sway/scripts/reorder-workspace.sh"
