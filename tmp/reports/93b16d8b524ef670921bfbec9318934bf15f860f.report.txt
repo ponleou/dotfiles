@@ -1,0 +1,14 @@
+
+Squashed commits from autocommit/[a04860bca172db87b0fce0906a91dd719ca40c5b](https://codeberg.org/ponleou/dotfiles/commit/a04860bca172db87b0fce0906a91dd719ca40c5b)
+Last no-diff commit found from autocommit: [d02e5cf4a4612b1ada195e2bec9ee38124f553c0](https://codeberg.org/ponleou/dotfiles/commit/d02e5cf4a4612b1ada195e2bec9ee38124f553c0)
+
+commit count: 6
+diff:
+```
+
+A	stows/essentials/sway/.config/sway/scripts/spread-to-workspaces.sh
+M	stows/essentials/sway/.config/sway/keybinds
+M	stows/essentials/sway/.config/sway/scripts/next-or-new-workspace.sh
+M	stows/essentials/sway/.config/sway/scripts/previous-or-new-workspace.sh
+M	stows/essentials/sway/.config/sway/scripts/spread-to-workspaces.sh
+```
