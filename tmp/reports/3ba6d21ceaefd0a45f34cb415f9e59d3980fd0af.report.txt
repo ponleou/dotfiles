@@ -1,0 +1,9 @@
+
+Squashed commits from autocommit/[7bb27dec4374c915665c4494057f2904540b9d51](https://codeberg.org/ponleou/dotfiles/commit/7bb27dec4374c915665c4494057f2904540b9d51)
+Last no-diff commit found from autocommit: [38115b2d36e23e9f0030ed0a1cb7ff046d088b9d](https://codeberg.org/ponleou/dotfiles/commit/38115b2d36e23e9f0030ed0a1cb7ff046d088b9d)
+
+commit count: 1
+diff:
+```
+A	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc.lock.rmlock.rmlock.rmlock.rmlock.rmlock
+```
