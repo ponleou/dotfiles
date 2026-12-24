@@ -108,10 +108,6 @@ fi
 
 source $ZSH/oh-my-zsh.sh
 
-export ANDROID_HOME="/home/ponleou/Android/Sdk"
-export ANDROID_SDK_ROOT="/home/ponleou/Android/Sdk"
-export PATH=$PATH:$HOME/.dotnet/tools
-
 # for GPG git commit signing
 export GPG_TTY=$(tty)
 
