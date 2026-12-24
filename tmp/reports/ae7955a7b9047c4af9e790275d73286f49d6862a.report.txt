@@ -1,0 +1,19 @@
+
+Squashed commits from autocommit/[a9b534203dd1cfecea094463679a598d388421bc](https://codeberg.org/ponleou/dotfiles/commit/a9b534203dd1cfecea094463679a598d388421bc)
+Last no-diff commit found from autocommit: [6538e247526c184412764fe8290f67d24ac7b160](https://codeberg.org/ponleou/dotfiles/commit/6538e247526c184412764fe8290f67d24ac7b160)
+
+commit count: 2
+diff:
+```
+
+D	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc.lock
+D	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc.lock.rmlock
+D	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc.lock.rmlock.rmlock
+D	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc.lock.rmlock.rmlock.rmlock
+D	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc.lock.rmlock.rmlock.rmlock.rmlock
+D	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc.lock.rmlock.rmlock.rmlock.rmlock.rmlock
+M	stows/essentials/easyeffects/.config/easyeffects/db/easyeffectsrc
+M	stows/essentials/easyeffects/.config/easyeffects/db/equalizerrc
+M	stows/essentials/easyeffects/.local/share/easyeffects/output/G14 Speaker.json
+M	stows/essentials/omz/.zshrc
+```
