@@ -142,6 +142,7 @@ alias ob="sudo systemctl start pon-onbattery"
 
 alias inkling="~/PolyStrata/terminal/run-inkling-inkling-2-mini-gsq-rco-iq3_s.sh"
 alias qwen="~/.local/bin/llm/rustingstrata_qwen.sh"
+alias chonk="~/.local/bin/llm/rustingstrata_chonk.sh"
 alias kllm="~/.local/bin/llm/kill_llm.sh"
 
 source ~/.zsh/theme-zsh-syntax-highlighting.zsh 
