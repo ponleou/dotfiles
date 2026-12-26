@@ -124,9 +124,7 @@
     "font_size": 11.0,
     "dock": "bottom",
     "font_family": "FiraCode Nerd Font Mono",
-    "font_fallbacks": [
-      ".ZedMono"
-    ]
+    "font_fallbacks": [".ZedMono"]
   },
   "base_keymap": "VSCode",
   "relative_line_numbers": "enabled",
@@ -136,14 +134,10 @@
   "minimap": {
     "show": "never"
   },
-  "buffer_font_fallbacks": [
-    ".ZedMono"
-  ],
+  "buffer_font_fallbacks": [".ZedMono"],
   "buffer_font_family": "FiraCode Nerd Font Mono",
   "file_types": {
-    "cpp": [
-      "*.hip"
-    ]
+    "cpp": ["*.hip"]
   },
   "soft_wrap": "editor_width",
   "tab_size": 2,
@@ -160,20 +154,16 @@
   },
   "languages": {
     "Nix": {
-      "language_servers": [
-        "nil",
-        "!nixd",
-        "discord_presence"
-      ],
+      "language_servers": ["nil", "!nixd", "discord_presence"],
       "formatter": {
         "external": {
           "command": "nixfmt",
-          "arguments": [
-            "--quiet",
-            "--"
-          ]
+          "arguments": ["--quiet", "--"]
         }
       }
+    },
+    "Python": {
+      "language_servers": ["ty", "ruff", "!basedpyright", "discord_presence"]
     }
   }
 }
