@@ -166,11 +166,24 @@
       "language_servers": ["ty", "ruff", "!basedpyright", "discord_presence"]
     }
   },
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "checkOnSave": false,
+        "cargo": {
+          "buildScripts": {
+            "enable": false
+          }
+        },
+        "procMacro": {
+          "enable": false
+        }
+      }
+    }
+  },
   "context_servers": {
     "solidcraft": {
-      "args": [
-        "mcp"
-      ],
+      "args": ["mcp"],
       "command": "/usr/bin/solidcraft-cli"
     }
   }

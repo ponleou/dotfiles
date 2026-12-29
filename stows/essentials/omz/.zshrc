@@ -115,6 +115,7 @@ export GPG_TTY=$(tty)
 export LLAMA_CACHE="/opt/llama.cpp"
 
 alias code='zeditor' 
+alias pi="~/.local/bin/bwrap-pi.sh"
 
 dotfiles_path="~/.dotfiles"
 alias se="$dotfiles_path/stow-essentials.sh"
