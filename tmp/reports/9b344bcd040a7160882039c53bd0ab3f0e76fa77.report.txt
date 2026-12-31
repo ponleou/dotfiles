@@ -1,0 +1,9 @@
+
+Squashed commits from autocommit/[aa3a998ecefbcc33963231f13938dc7bbcf07b90](https://codeberg.org/ponleou/dotfiles/commit/aa3a998ecefbcc33963231f13938dc7bbcf07b90)
+Last no-diff commit found from autocommit: [e221d3844e3384efb23558870c11fd8e6b638214](https://codeberg.org/ponleou/dotfiles/commit/e221d3844e3384efb23558870c11fd8e6b638214)
+
+commit count: 1
+diff:
+```
+M	stows/script/user/.local/bin/inotifywait
+```

@@ -98,6 +98,7 @@ _(and more to come)_
 | `$mod + Shift + 1-9/0`           | Move window to workspace 1-10                               |
 | `$mod + Shift + X`               | Move window to next workspace (create workspace if end)     |
 | `$mod + Shift + Z`               | Move window to previous workspace (create workspace if end) |
+| `$mod + Shift + S`               | Spread all windows in current workspace to other workspaces |
 | `$mod + Tab`                     | Move focused window to scratchpad                           |
 | `$mod + Shift + Tab`             | Show/cycle scratchpad windows                               |
 

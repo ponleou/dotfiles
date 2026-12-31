@@ -1,2 +1,19 @@
+[Presets]
+lastLoadedOutputPreset=G14 Speaker
+
+[StreamInputs]
+inputDevice=alsa_input.usb-R__DE_Microphones_R__DE_NT-USB_Mini_3E81F21F-00.mono-fallback
+visiblePage=pluginsPage
+
 [StreamOutputs]
-usedPresets=G14 Speaker:97,none:84,Bose QC Ultra Earbuds:24
+mostUsedPresets=G14 Speaker,none,Bose QC Ultra Earbuds,Soundcore Space One
+outputDevice=alsa_output.pci-0000_07_00.6.analog-stereo
+plugins=equalizer#0,equalizer#1
+pluginsListWidth=300
+usedPresets=G14 Speaker:121,none:109,Bose QC Ultra Earbuds:34,Soundcore Space One:14
+visiblePage=pluginsPage
+visiblePlugin=equalizer#1
+
+[Window]
+height=1022
+width=1692
