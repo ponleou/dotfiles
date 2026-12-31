@@ -1,0 +1,10 @@
+
+Squashed commits from autocommit/[367d940f2db97f4594c74c19eba4a17b2e9c114b](https://codeberg.org/ponleou/dotfiles/commit/367d940f2db97f4594c74c19eba4a17b2e9c114b)
+Last no-diff commit found from autocommit: [4bb686fea973dca11800af8911678249c3ad5573](https://codeberg.org/ponleou/dotfiles/commit/4bb686fea973dca11800af8911678249c3ad5573)
+
+commit count: 1
+diff:
+```
+M	stows/essentials/zed/.config/zed/settings.json
+M	stows/essentials/zed/.config/zed/settings.json.build
+```

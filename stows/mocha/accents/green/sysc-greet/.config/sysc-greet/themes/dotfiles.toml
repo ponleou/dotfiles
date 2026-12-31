@@ -1,0 +1,14 @@
+name = "Dotfiles"
+
+[colors]
+bg_base      = "#1e1e2e"  # Base
+bg_active    = "#313244"  # Surface0
+primary      = "#a6e3a1"  # Green
+secondary    = "#89b4fa"  # Blue
+accent       = "#a6e3a1"  # Green
+warning      = "#f9e2af"  # Yellow
+danger       = "#f38ba8"  # Red
+fg_primary   = "#cdd6f4"  # Text
+fg_secondary = "#bac2de"  # Subtext1
+fg_muted     = "#a6adc8"  # Subtext0
+border_focus = "#cba6f7"  # Mauve
