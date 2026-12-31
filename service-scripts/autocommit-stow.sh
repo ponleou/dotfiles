@@ -83,7 +83,8 @@ export -f trigger_hook
 export -f check_connection
 
 # it doesnt watch .git folder, tmp folder, and all files ending with .build
-inotifywait -q -m -r --exclude '/\.git($|/)|/tmp($|/)|\.build$' \
+# using v4.23.9.0 because lastest version `--exclude` doesnt work anymore, we love rust rebuilds
+~/.local/bin/inotifywait -q -m -r --exclude '/\.git($|/)|/tmp($|/)|\.build$' \
   -e CLOSE_WRITE \
   -e CREATE \
   -e DELETE \
