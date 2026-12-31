@@ -112,7 +112,7 @@ source $ZSH/oh-my-zsh.sh
 export GPG_TTY=$(tty)
 
 # llama.cpp models location
-export LLAMA_CACHE="/opt/llama.cpp"
+export LLAMA_CACHE="/opt/clankers"
 
 alias code='zeditor' 
 alias pi="~/.local/bin/bwrap-pi.sh"
@@ -141,10 +141,9 @@ alias gl="git log"
 alias op="sudo systemctl start pon-onpower"
 alias ob="sudo systemctl start pon-onbattery"
 
-alias inkling="~/PolyStrata/terminal/run-inkling-inkling-2-mini-gsq-rco-iq3_s.sh"
-alias qwen="~/.local/bin/llm/pyroclast_qwen.sh"
-alias chonk="~/.local/bin/llm/pyroclast_chonk.sh"
-alias kllm="~/.local/bin/llm/kill_llm.sh"
+alias qwen="~/.local/bin/clankers/pyroclast_qwen.sh"
+alias chonk="~/.local/bin/clankers/pyroclast_chonk.sh"
+alias kllm="~/.local/bin/clankers/kill_llm.sh"
 
 source ~/.zsh/theme-zsh-syntax-highlighting.zsh 
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

@@ -17,13 +17,14 @@ bwrap \
     --symlink usr/sbin /sbin \
     --proc /proc \
     --dev /dev \
-    --tmpfs /tmp \
+    --bind "$home"/.pi/tmp /tmp \
     --unshare-all --share-net \
     --ro-bind /etc/resolv.conf /etc/resolv.conf \
     --ro-bind /etc/hosts /etc/hosts \
     --ro-bind /etc/nsswitch.conf /etc/nsswitch.conf \
     --ro-bind /run/systemd/resolve/io.systemd.Resolve /run/systemd/resolve/io.systemd.Resolve \
     --ro-bind "$home"/.gitconfig "$pi_home"/.gitconfig \
+    --bind "$home"/.pi-lens "$pi_home"/.pi-lens \
     --ro-bind "$home"/.pi "$pi_home"/.pi \
     --bind "$home"/.pi/agent "$pi_home"/.pi/agent \
     --ro-bind "$home"/.pi/agent/AGENTS.md "$pi_home"/.pi/agent/AGENTS.md \
